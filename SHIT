@@ -1,0 +1,20 @@
+1	Report Date	Lost Merchants	Report Date = CALCULATE(MAX(Dim_Time[full_date]), ALL(Dim_Time), Dim_Time[is_latest_complete_month] = TRUE())					Date	
+2	Merchants Base	Attrition Rate	Merchants Base = CALCULATE(DISTINCTCOUNT(Dim_Merchant[merchant_id]), Dim_Merchant[is_current] = TRUE(), Dim_Merchant[merchant_key] <> -1)					Whole number	
+3	Lost Merchants	Attrition Rate, region donut	"Lost Merchants =
+CALCULATE(DISTINCTCOUNT(Dim_Merchant[merchant_id]), FILTER(Dim_Merchant, Dim_Merchant[is_current] = TRUE() && Dim_Merchant[merchant_key] <> -1 && (NOT ISBLANK(Dim_Merchant[termination_date]) || DATEDIFF(Dim_Merchant[last_transaction_date], [Report Date], DAY) > 90)))"					Whole number	
+4	Attrition Rate	KPI 1, category bar	Attrition Rate = DIVIDE([Lost Merchants], [Merchants Base])					0.0%	
+5	Retention Rate	KPI 2	Retention Rate = 1 - [Attrition Rate]					0.0%	
+6	Is At Risk Flag	At Risk Merchants	"Is At Risk Flag =
+IF(CALCULATE(COUNTROWS(Fact_Merchant_Growth), ALL(Dim_Time), Dim_Time[is_latest_complete_month] = TRUE(), Fact_Merchant_Growth[mom_growth_pct] <= -10) > 0, 1, 0)"					1 or 0	
+7	At Risk Merchants	KPI 3, table	At Risk Merchants = SUMX(VALUES(Dim_Merchant[merchant_id]), [Is At Risk Flag])					Whole number	
+8	Revenue at Risk (Cr)	KPI 4	"Revenue at Risk (Cr) = DIVIDE(SUMX(VALUES(Dim_Merchant[merchant_id]), [Is At Risk Flag] * [Total Revenue]), 10000000)
+(uses [Total Revenue] from sheet 2)"					0.00	
+9	Attrition Rate (Month)	Attrition Trend	"Attrition Rate (Month) =
+VAR ms = MIN(Dim_Time[full_date])
+VAR me = MAX(Dim_Time[full_date])
+VAR lost = CALCULATE(DISTINCTCOUNT(Dim_Merchant[merchant_id]), FILTER(Dim_Merchant, Dim_Merchant[is_current] = TRUE() && Dim_Merchant[termination_date] >= ms && Dim_Merchant[termination_date] <= me))
+VAR opening = CALCULATE(DISTINCTCOUNT(Dim_Merchant[merchant_id]), FILTER(Dim_Merchant, Dim_Merchant[is_current] = TRUE() && Dim_Merchant[merchant_key] <> -1 && Dim_Merchant[onboarding_date] < ms && (ISBLANK(Dim_Merchant[termination_date]) || Dim_Merchant[termination_date] >= ms)))
+RETURN DIVIDE(lost, opening)"					0.0%	
+10	Attrition Target	Attrition Trend	Attrition Target = 0.05   (placeholder: replace with a What-if parameter once the business gives the target)					0.0%	
+11	Risk Level (calculated column)	Optional: risk colour in tables	"Fact_Merchant_Growth[risk_level] =
+SWITCH(TRUE(), ISBLANK(Fact_Merchant_Growth[mom_growth_pct]), ""Low"", Fact_Merchant_Growth[mom_growth_pct] > -10, ""Low"", Fact_Merchant_Growth[mom_growth_pct] >= -25, ""Medium"", ""High"")"					Text	
