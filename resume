@@ -1,0 +1,63 @@
+1. Trade Finance Use Case
+Assignment Name: Trade Finance Use Case
+Billed: N (Internal)
+Assigned By: Ravishankaran Subramanian
+Duration: Nov 2025 to Jan 2026
+Details:
+Developed separate workflow platforms for sender and receiver banks to support trade finance operations and bank-to-bank communication. Implemented a GenAI-powered verification system to automate document validation and reduce manual effort.
+2. HNB Snowflake Data Modelling
+Assignment Name: HNB Snowflake Data Modelling
+Billed: N (Internal)
+Assigned By: Bhim Singh
+Duration: Feb 2026 to Apr 2026
+Details:
+Converted legacy scripts into Snowflake-compatible versions to support data processing and modelling. Developed stored procedures for the converted scripts and tested execution, data flow, and output accuracy.
+3. Agent Building – Microsoft AutoGen AI
+Assignment Name: Agent Building – Microsoft AutoGen AI
+Billed: N (Internal)
+Assigned By: Balaji Senthiappan
+Duration: May 2026 to Jun 2026
+Details:
+Developed multi-agent AI workflows using Microsoft AutoGen to automate business tasks and coordinate specialized AI agents. Worked on agent orchestration, task execution, and integration of AI capabilities to build intelligent automated solutions.
+4. TARGO Reconciliation Using AutoGen AI
+Assignment Name: TARGO Reconciliation Using AutoGen AI
+Billed: N (Internal)
+Assigned By: Shankar
+Duration: Jun 2026 to Jul 2026
+Details:
+Worked on an AI-assisted reconciliation solution using Mistral to profile data, interpret schemas, and generate source-to-target mappings, transformation logic, and reconciliation rules from business requirements. Developed Python-based reconciliation services, comparison scripts, validation logic, and API integrations using Pandas/Spark on Azure Private Cloud, with human-in-the-loop validation.
+5. Auto Loan Negotiator POC
+Assignment Name: Auto Loan Negotiator POC
+Billed: N (Internal)
+Assigned By: Balaji Senthiappan
+Duration: Jun 2026 to Jul 2026
+Details:
+Developed an AI-powered loan negotiation solution using Python and Microsoft AutoGen AI to support EMI restructuring and borrower-lender negotiation workflows. Implemented repayment analysis, loan recovery workflows, and decision-support capabilities to explore optimized repayment solutions.
+6. Private Equity Deal Screening Platform
+Assignment Name: Private Equity Deal Screening Platform
+Billed: N (Internal)
+Assigned By: Balaji Senthiappan
+Duration: Jul 2026 to Sep 2026
+Details:
+Developed an AI-powered solution to extract and analyse information from company and investment documents for private equity deal screening. Used Python and Neo4j to create knowledge graphs, map relationships between companies and investment entities, and visualize investment networks.
+7. Web Scraping and Data Analysis
+Assignment Name: Web Scraping and Data Analysis
+Billed: N (Internal)
+Assigned By: Balaji Senthiappan
+Duration: Jul 2026 to Aug 2026
+Details:
+Developed web-scraping workflows using Python Scrapy to extract financial and economic information from Deloitte and ING Think websites, including web pages and PDF documents. Used Docling to parse and structure relevant content into JSON, CSV, and Excel formats for further analysis.
+8. Merchant Intelligence Platform (MIP)
+Assignment Name: Merchant Intelligence Platform (MIP)
+Billed: N (Internal)
+Assigned By: Bhim Singh
+Duration: Oct 2026 to Present
+Details:
+Developed data pipelines and dimensional models using Azure Synapse and SQL to consolidate merchant, customer, transaction, location, and acquiring data. Developed Power BI dashboards and DAX measures to analyse merchant revenue, growth, retention, attrition, and risk, supporting business monitoring and decision-making.​‌
+
+
+and now this info here is old resume:
+Hexaware Technologies - Software Engineer Level 1 Chennai, India | March 2025 - Present Trade Finance POC • Created datasets for AI/ML-based document classification in the trade finance domain. • Simulated end-to-end bank-to-bank approval workflows with the architecture team. • Supported intelligent document processing aligned with trade compliance standards. CBQ Prototype - Multi-Bank Qatar Platform • Developed backend APIs in Python for a platform connecting four Qatar-based banks. • Collaborated with clients and internal teams to design secure and scalable API workflows. • Contributed to backend integration and performance optimization. Auto Loan Negotiation POC • Designed an AI-driven loan negotiation system for EMI restructuring and repayment analysis. • Built automated negotiation workflows using Microsoft AutoGen AI. • Developed loan recovery and repayment optimization processes with decision-support capabilities. Private Equity Deal Screening Platform • Built an AI-powered solution for private equity deal screening and investment analysis. • Developed text extraction pipelines and transformed extracted data into business insights. • Created Neo4j knowledge graphs to visualize company relationships and investment networks. Hexaware Technologies - Trainee Chennai, India | September 2024 - December 2024 • Learned advanced SQL concepts including joins, window functions, and stored procedures. • Developed an end-to-end Asset Management Application using .NET, SQL Server, and React. • Participated in database design, backend development, testing, and application integration. KAPITUS - Operational Specialist / Fraud Analyst Chennai, India | January 2025 - March 2025 • Monitored financial transactions to identify suspicious activities and potential fraud. • Performed transaction verification, data validation, and operational support activities. • Assisted fraud investigations through transaction analysis and compliance reporting.
+
+make it into a resume and here is the format.​‌
+
